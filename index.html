@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Portfolio</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
+        <!-- Simple line icons-->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.5.5/css/simple-line-icons.min.css" rel="stylesheet" />
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,300italic,400italic,700italic" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+
+
+        <style>
+            #mainCarousel .carousel-inner {
+                position: relative;
+                width: 100%;
+                overflow: hidden;
+            }
+
+            #mainCarousel .carousel-item {
+                position: relative;
+                display: none;
+                float: left;
+                width: 100%;
+                margin-right: -100%;
+                backface-visibility: hidden;
+                transition: transform 0.8s ease-in-out;
+            }
+
+            #mainCarousel .carousel-item.active,
+            #mainCarousel .carousel-item-next,
+            #mainCarousel .carousel-item-prev {
+                display: block;
+            }
+
+            #mainCarousel .carousel-item-next:not(.carousel-item-start),
+            #mainCarousel .active.carousel-item-end {
+                transform: translateX(100%);
+            }
+
+            #mainCarousel .carousel-item-prev:not(.carousel-item-end),
+            #mainCarousel .active.carousel-item-start {
+                transform: translateX(-100%);
+            }
+        </style>
+
+        <style>
+            /* 햄버거 메뉴 */
+            .menu-toggle {
+                background-color: #6B5295 !important;
+                color: #F8E9A1 !important;
+            }
+
+            /* 햄버거 메뉴 마우스 호버 */
+            .menu-toggle:hover {
+                background-color: #F8E9A1 !important;
+                color: #6B5295 !important;
+            }
+
+            /* 펼쳐진 사이드 메뉴 배경 */
+            #sidebar-wrapper {
+                background-color: #6B5295 !important;
+            }
+
+            /* 사이드 메뉴 글자 색상 */
+            .sidebar-nav a {
+                color: #F8E9A1 !important;
+            }
+
+            /* 맨 위로 이동하는 버튼 */
+            .scroll-to-top {
+                background-color: #6B5295 !important;
+                color: #F8E9A1 !important;
+            }
+
+            .scroll-to-top:hover {
+                background-color: #F8E9A1 !important;
+                color: #6B5295 !important;
+            }
+        </style>
+
+
+        <style>
+            /* BACK, TOP 버튼 */
+            .btn1, .btn2 {
+                background-color: #6B5295 !important;
+                color: #F8E9A1 !important;
+                transition: 0.3s ease;
+            }
+
+            /* BACK, TOP 버튼 마우스 호버 */
+            .btn1:hover, .btn2:hover {
+                background-color: #F8E9A1 !important;
+                color: #6B5295 !important;
+            }
+        </style>
+
+
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <a class="menu-toggle rounded" href="#"><i class="fas fa-bars"></i></a>
+        <nav id="sidebar-wrapper">
+            <ul class="sidebar-nav">
+                <li class="sidebar-brand"><a href="#page-top">KIM TAEHEE</a></li>
+    
+                <li class="sidebar-nav-item"><a href="#about">About</a></li>
+                <li class="sidebar-nav-item"><a href="#portfolio">Portfolio</a></li>
+            </ul>
+        </nav>
+        
+        
+        <!--메인 이미지-->
+        <section id="about">
+            <img class="img-fluid" src="img/main-1.png" alt="..." width="100%" />
+        </section>
+        
+    
+        
+        
+        <!-- Portfolio Section-->
+        <section class="page-section portfolio" data-aos="fade-down" data-aos-duration="1000" id="portfolio">
+            <div class="container">
+                <!-- Portfolio Section Heading-->
+                <p class="portfolio_title">Portfolio</p>
+                <div class="portfolio_title_line"></div>
+                <!-- Portfolio Grid Items-->
+                <div class="row justify-content-center">
+                    <!-- Portfolio Item 1-->
+                    <div class="col-md-4 col-lg-4 mb-5">
+                        <a href="portfolio01.html">
+                        <div class="portfolio-item mx-auto">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="img/thumbnail-1.png" alt="..." width="100%" />
+                        </div>
+                        </a>
+                    </div>
+                    <!-- Portfolio Item 2-->
+                    <div class="col-md-4 col-lg-4 mb-5">
+                       <a href="portfolio02.html">
+                        <div class="portfolio-item mx-auto">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="img/thumbnail-2.png" alt="..." width="100%" />
+                        </div>
+                        </a>
+                    </div>
+                    <!-- Portfolio Item 3-->
+                    <div class="col-md-4 col-lg-4 mb-5">
+                        <a href="portfolio03.html">
+                        <div class="portfolio-item mx-auto">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <!--src="thumbnail.png"만 수정하세요-->
+                            <img class="img-fluid" src="img/thumbnail-3.png" alt="..." width="100%" />
+                        </div>
+                        </a>
+                    </div>
+                    <!--여기까지 복사-->
+                </div>
+            </div>
+        </section>
+        
+        
+    
+        <!-- Footer-->
+        <footer class="footer text-center">
+            <div class="container px-4 px-lg-5">
+                <p class="small mb-0">Copyright &copy; KIM TAEHEE Website</p>
+            </div>
+        </footer>
+        <!-- Scroll to Top Button-->
+        <a class="scroll-to-top rounded" href="#page-top"><i class="fas fa-angle-up"></i></a>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+
+<!-- 메인 배너 자동 슬라이드 -->
+        <script>
+            const about = document.querySelector('#about');
+            const original = about.querySelector('img');
+
+            const carousel = document.createElement('div');
+            carousel.id = 'mainCarousel';
+            carousel.className = 'carousel slide';
+
+            carousel.innerHTML = `
+                <div class="carousel-inner">
+                    <div class="carousel-item active"></div>
+
+                    <div class="carousel-item">
+                        <img src="img/main-2.png"
+                            class="d-block w-100"
+                            alt="메인 배너 2">
+                    </div>
+                
+                </div>
+
+                <button class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#mainCarousel"
+                        data-bs-slide="prev"
+                        aria-label="이전 배너">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#mainCarousel"
+                        data-bs-slide="next"
+                        aria-label="다음 배너">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            `;
+
+            about.appendChild(carousel);
+
+            carousel.querySelector('.carousel-item')
+                    .appendChild(original);
+
+            new bootstrap.Carousel(carousel, {
+                interval: 3000,
+                ride: 'carousel',
+                wrap: true,
+                touch: true
+            });
+        </script>   
+
+        
+        <!-- 슬라이드 자동 재생 설정 -->
+        <script>
+            (() => {
+                const banner = document.getElementById('mainCarousel');
+
+                const instance = bootstrap.Carousel.getInstance(banner);
+
+                if (instance) instance.dispose();
+
+                const autoSlide = new bootstrap.Carousel(banner, {
+                    interval: 3000,
+                    pause: false,
+                    wrap: true,
+                    touch: true
+                });
+
+                autoSlide.cycle();
+            })();
+        </script>
+
+
+    </body>
+</html>
